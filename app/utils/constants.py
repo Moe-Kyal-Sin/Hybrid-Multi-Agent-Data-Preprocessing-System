@@ -1,0 +1,1 @@
+MAX_PREVIEW_ROWS = 5

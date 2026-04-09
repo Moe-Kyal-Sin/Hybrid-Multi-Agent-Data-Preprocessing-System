@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+
+# Uploads
+app/uploads/*
+!app/uploads/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
